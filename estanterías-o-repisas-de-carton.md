@@ -1,0 +1,5 @@
+idea 1 se trata de una repisa flotante de un solo nivel compuesta por dos partes unidas por cilindros uniformes de colores que al fusionarse le dan resistencia y un aspecto retro muy colorido que ilumina los espacios en donde sea ubicada se podría utilizar en espacios pequeños y seria útil para el almacenamiento y exposición de objetos y souvenirs
+
+idea 2  se trata de una repisa flotante de varios niveles y varios compartimentos con una forma cóncava y con una estructura de base amplia  ideal para acomodar y y solucionar problemas de espacio y almacenamiento convirtiéndose en una buena idea para coleccionar  objetos o depositar cosas que utilizas comúnmente 
+
+idea 3 se trata de una repisa flotante y sencilla de dos niveles  que posee dos dimensiones iguales ideal para espacios reducidos y para ubicar cosas sencillas y que no requieran de espacios muy amplios como por ejemplo el lugar donde podrías poner  recipientes con esferos lápices y cosas escolares de poco peso y cantidad 
